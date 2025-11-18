@@ -1,0 +1,1 @@
+We have collected ____ evidence from the mobile device. We used Android 13 iso image, 
