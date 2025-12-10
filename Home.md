@@ -1,5 +1,8 @@
 
 # Welcome to the CIS_3345_GDP_JS_MR_ZS wiki!
+These pages were created in the practice of mobile forensics. The cases were created was a stalker cases who blackmailed and threatened to leak the victims personal information. The stalkers mobile device was seized and taken in for investigation. This is our progress and results on said investigation.  
+
+Refer down below for the tools that we used, the rules and guidelines we had to follow along with  
 
 * [Tools](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Chain-of-Custody)
 
