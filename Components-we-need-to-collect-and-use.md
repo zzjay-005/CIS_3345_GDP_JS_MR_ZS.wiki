@@ -19,7 +19,7 @@ System logs
 Why it matters:
 Provides baseline context and supports the construction of an accurate timeline.
 
-2. Communication Artifacts
+### 2. Communication Artifacts
 SMS/MMS Messages
 
 Full message bodies
@@ -55,7 +55,7 @@ Deleted fragments found in app databases or unallocated space
 Why it matters:
 Communication provides direct evidence of threats, harassment, and ransom demands.
 
-3. Contacts & Identity Information
+### 3. Contacts & Identity Information
 
 Full contacts list
 
@@ -68,7 +68,7 @@ Contact images, notes, or metadata
 Why it matters:
 Helps identify the relationship between the suspect and the victim.
 
-4. Deleted Data
+### 4. Deleted Data
 
 Autopsy and mobile parsers can recover:
 
@@ -85,7 +85,7 @@ Deleted app data (journal/WAL files, unallocated space)
 Why it matters:
 Deletion attempts can show intent to hide evidence or destroy incriminating data.
 
-5. Browser & Online Activity
+### 5. Browser & Online Activity
 Browser History
 
 URLs visited
@@ -107,7 +107,7 @@ Metadata for downloaded apps or tools used to hide identity
 Why it matters:
 Browser activity can show the suspect researching harassment methods or accessing leak platforms.
 
-6. Files Containing Sensitive Victim Information
+### 6. Files Containing Sensitive Victim Information
 
 Any files created, downloaded, or stored on the device that include or reference the victim’s private data.
 
@@ -124,7 +124,7 @@ Photo/video metadata (EXIF)
 Why it matters:
 These files may be the basis of the ransom threats.
 
-7. App Data (Application Artifacts)
+### 7. App Data (Application Artifacts)
 
 Each app stores forensic evidence in:
 
@@ -151,7 +151,7 @@ Files stored by file manager apps
 Why it matters:
 Apps often reveal activity not visible in SMS or call logs.
 
-8. Location & GPS Artifacts
+### 8. Location & GPS Artifacts
 
 GPS logs
 
@@ -166,7 +166,7 @@ App-level location logs (Google Maps, social media, etc.)
 Why it matters:
 Helps confirm proximity, stalking behavior, or situational context for communications and file access.
 
-9. Timeline Components
+### 9. Timeline Components
 
 All timestamps collected from:
 
