@@ -10,7 +10,7 @@ The image was compressed into a tar file type that required the use of 7-zip to 
 
 is an open-source file archiver that is compatible with many file types. Is used for compression and decompression of groups of files. 
 ### Compatible File types includes
-(APM, ar, ARJ, chm, cpio, deb, FLV, JAR, LHA/LZH, LZMA, MSLZ, Office Open XML, onepkg, RAR, RPM, smzip, SWF, XAR, and Z archives and cramfs, DMG, FAT, HFS, ISO, MBR, NTFS, SquashFS, UDF, and VHD disk images).  
+APM, AR, ARJ, CHM, CPIO, DEB, FLV, JAR, LHA/LZH, LZMA, MSLZ, Office Open XML, ONEPKG, RAR, RPM, SMZIP, SWF, XAR, and Z archives, as well as CRAMFS, DMG, FAT, HFS, ISO, MBR, NTFS, SquashFS, UDF, and VHD disk images 
 
 Using the autopsy, attach the image as a logical file/folder as a data source.  
 
@@ -18,7 +18,7 @@ Using the autopsy, attach the image as a logical file/folder as a data source.
 
 A disk image is a copy of the storage of the image which include partitions and unallocated files, normally compressed to reduce size. 
 
-Logical files contain a description of records, 
+Logical files represent the files and folders extracted from a device without including the underlying file system structure or unallocated space.
 
 ## Tar.gz 
 This file type uses different grouping and compression algorithms.
