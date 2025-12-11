@@ -6,6 +6,5 @@ Here are some rules and laws that are put are needed to be read and obeyed as th
  * Federal rules of evidence- Rules that govern the authentication and admissibility of digital evidence in court  
  * Chain of Custody- Maintains a detailed documented record of every person who handled the evidence
  * Privacy Laws- Investigators must comply with data privacy and protection laws, avoiding the unauthorized access or divulging of personal information. 
-
-Licensing-
+* Licensing-
 Allows people to freely share, copy, adabpt, remix, and build upon the work for non-commercial purposes as long there is proper credit given to the author.
