@@ -1,5 +1,4 @@
-## Android 13 image file 
-– obtain from digital corpora 
+
 
 Size 18 GB compressed / 32 GB uncompressed  
 
