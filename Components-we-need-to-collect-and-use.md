@@ -1,6 +1,6 @@
 ## Evidence Components to Collect
 
-# 1. Device & System Information
+### 1. Device & System Information
 
 Fundamental system details needed to validate the source and context of all artifacts.
 
