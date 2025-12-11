@@ -9,7 +9,7 @@ The image was compressed into a tar file type that required the use of 7-zip to 
 ## 7-zip  
 
 is an open-source file archiver that is compatible with many file types. Is used for compression and decompression of groups of files. 
-** Compatible File types includes **
+### Compatible File types includes
 (APM, ar, ARJ, chm, cpio, deb, FLV, JAR, LHA/LZH, LZMA, MSLZ, Office Open XML, onepkg, RAR, RPM, smzip, SWF, XAR, and Z archives and cramfs, DMG, FAT, HFS, ISO, MBR, NTFS, SquashFS, UDF, and VHD disk images).  
 
 Using the autopsy, attach the image as a logical file/folder as a data source.  
