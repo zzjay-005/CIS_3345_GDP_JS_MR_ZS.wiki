@@ -17,6 +17,6 @@ Using the autopsy, attach the image as a logical file/folder as a data source.
 
 A disk image is a copy of the storage of the image, normally compressed to reduce size. 
 
-Logical file  
+Logical file
 
  
