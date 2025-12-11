@@ -23,7 +23,8 @@ IMO is an instant messaging and VoIP application that supports text, media shari
 * Recovered messages include text and shared-file metadata.
 * No audio or video call recordings were located.
 
-## Viber message - Viber is a free messaging and voice-over-IP (VoIP) application that allows users to send text messages, make voice and video calls, and share multimedia
+## Viber message 
+Viber is a free messaging and voice-over-IP (VoIP) application that allows users to send text messages, make voice and video calls, and share multimedia
 
 ### Findings:
 
