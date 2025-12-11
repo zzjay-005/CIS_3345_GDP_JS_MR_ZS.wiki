@@ -5,8 +5,14 @@ These pages were created in the practice of mobile forensics. The cases were cre
 
 Refer to sidebar on the right for the tools that we used, the rules and guidelines we had to follow along with our final report and the analyzation of our evidence. 
 
+* [Case Objective](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Case-Objective)
+
+* [Evidence analysis](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Evidence-Analysis)
+
+* [Final Report](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Final-Report)
+
+* [Chain of Custody](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Chain-of-Custody)
+
 * [Tools](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Chain-of-Custody)
 
 * [Rules and Guideline](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Rules-and-Guidelines)
-
-* [Chain of Custody](https://github.com/zzjay-005/CIS_3345_GDP_JS_MR_ZS/wiki/Chain-of-Custody)
